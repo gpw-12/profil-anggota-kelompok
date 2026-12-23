@@ -1,60 +1,151 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profil Gandhy</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f4f8;
-            margin: 0;
-            padding: 30px;
-        }
-
-        .profile {
-            max-width: 500px;
-            margin: 30px auto;
-            padding: 25px;
-            background-color: white;
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        h1 {
-            color: #2457a7;
-        }
-
-        .info {
-            text-align: left;
-            line-height: 1.8;
-        }
-
-        .description {
-            color: #555;
-        }
-    </style>
+    <title>Gandhy Prakoso Wibowo | Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="profile">
-        <h1>Profil Mahasiswa</h1>
-
-        <div class="info">
-            <p><strong>Nama:</strong> Gandhy Prakoso Wibowo</p>
-            <p><strong>NIM:</strong> 2025081055</p>
-            <p><strong>Program Studi:</strong> Sistem Informasi</p>
-            <p><strong>Universitas:</strong> Universitas Pembangunan Jaya</p>
+    <nav class="navbar">
+        <div class="logo">Gandhy Personal's Profile<span>.</span></div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#profile">Profile</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
         </div>
+    </nav>
 
-        <p class="description">
-            Saya adalah mahasiswa Sistem Informasi yang tertarik
-            mempelajari teknologi dan pengembangan aplikasi web.
-        </p>
-    </div>
+    <main class="wrapper">
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">PERSONAL PORTFOLIO</p>
+
+                <h1>Gandhy Prakoso Wibowo</h1>
+
+                <p class="role">Information Systems Student</p>
+
+                <p class="hero-description">
+                    Mahasiswa Sistem Informasi yang memiliki ketertarikan
+                    pada teknologi dan pengembangan aplikasi, khususnya
+                    Mobile Programming. Tertarik mempelajari proses
+                    pembuatan aplikasi yang inovatif dan bermanfaat
+                    bagi penggunanya.
+                </p>
+
+                <a href="#about" class="hero-button">Discover More</a>
+            </div>
+
+            <div class="photo-wrapper">
+                <img src="images/gandhy.jpeg"
+                     alt="Foto Gandhy Prakoso Wibowo"
+                     class="profile-photo">
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span>01</span>
+                <h2>About Me</h2>
+            </div>
+
+            <p>
+                Saya adalah mahasiswa S1 Sistem Informasi di Universitas
+                Pembangunan Jaya yang memiliki ketertarikan terhadap
+                perkembangan teknologi dan pemrograman. Salah satu
+                bidang yang menarik perhatian saya adalah Mobile
+                Programming, khususnya dalam pengembangan aplikasi
+                untuk perangkat mobile.
+
+                Saya tertarik mempelajari bagaimana sebuah aplikasi
+                dirancang, mulai dari tampilan antarmuka hingga
+                fungsionalitas yang dapat membantu kebutuhan
+                penggunanya. Saya juga memiliki motivasi untuk terus
+                mempelajari teknologi baru, meningkatkan kemampuan
+                pemrograman, dan mengembangkan ide menjadi aplikasi
+                yang bermanfaat.
+            </p>
+        </section>
+
+        <section class="section" id="profile">
+            <div class="section-heading">
+                <span>02</span>
+                <h2>Personal Information</h2>
+            </div>
+
+            <div class="info-grid">
+
+                <div class="info-item">
+                    <small>Full Name</small>
+                    <p>Gandhy Prakoso Wibowo</p>
+                </div>
+
+                <div class="info-item">
+                    <small>Student ID</small>
+                    <p>2025081055</p>
+                </div>
+
+                <div class="info-item">
+                    <small>University</small>
+                    <p>Universitas Pembangunan Jaya</p>
+                </div>
+
+                <div class="info-item">
+                    <small>Major</small>
+                    <p>Sistem Informasi</p>
+                </div>
+
+                <div class="info-item">
+                    <small>Main Interest</small>
+                    <p>Mobile Programming</p>
+                </div>
+
+                <div class="info-item">
+                    <small>Field of Interest</small>
+                    <p>Application Development</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="section-heading">
+                <span>03</span>
+                <h2>Education</h2>
+            </div>
+
+            <div class="education-card">
+                <small>UNDERGRADUATE PROGRAM</small>
+                <h3>Universitas Pembangunan Jaya</h3>
+                <p>S1 Sistem Informasi</p>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <span>04</span>
+                <h2>Skills & Interests</h2>
+            </div>
+
+            <div class="skills">
+                <span class="skill">Mobile Programming</span>
+                <span class="skill">Application Development</span>
+                <span class="skill">Programming Fundamentals</span>
+                <span class="skill">UI/UX Design</span>
+                <span class="skill">Web Development</span>
+                <span class="skill">Technology</span>
+                <span class="skill">Problem Solving</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Gandhy Prakoso Wibowo | Personal Portfolio</p>
+    </footer>
 
 </body>
 </html>

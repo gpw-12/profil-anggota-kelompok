@@ -3,57 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profil Ceppy</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f4f8;
-            margin: 0;
-            padding: 30px;
-        }
-
-        .profile {
-            max-width: 500px;
-            margin: 30px auto;
-            padding: 25px;
-            background-color: white;
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-
-        h1 {
-            color: #2457a7;
-        }
-
-        .info {
-            text-align: left;
-            line-height: 1.8;
-        }
-
-        .description {
-            color: #555;
-        }
-    </style>
+    <title>Ceppy Adrian Chandra | Profile</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="profile">
-        <h1>Profil Mahasiswa</h1>
-
-        <div class="info">
-            <p><strong>Nama:</strong> Ceppy</p>
-            <p><strong>NIM:</strong> 2025081059</p>
-            <p><strong>Program Studi:</strong> Sistem Informasi</p>
-            <p><strong>Universitas:</strong> Universitas Pembangunan Jaya</p>
+    <nav class="navbar">
+        <div class="logo">Adrian Personal's Profile<span>.</span></div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#profile">Profile</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
         </div>
+    </nav>
 
-        <p class="description">
-            Saya adalah mahasiswa yang tertarik mempelajari
-            Pemrograman dan Perancangan Website.
-        </p>
-    </div>
+    <main class="wrapper">
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">PERSONAL PORTFOLIO</p>
+
+                <h1>Ceppy Adrian Chandra</h1>
+
+                <p class="role">Information Systems Student</p>
+
+                <p class="hero-description">
+                    Mahasiswa Sistem Informasi yang memiliki ketertarikan
+                    pada teknologi, pengembangan web, dan pengelolaan
+                    basis data. Terus belajar dan mengembangkan kemampuan
+                    untuk menghadapi tantangan di bidang teknologi.
+                </p>
+
+                <a href="#about" class="hero-button">Discover More</a>
+            </div>
+
+            <div class="photo-wrapper">
+                <img src="orangganteng.jpeg"
+                     alt="Ceppy Adrian Chandra"
+                     class="profile-photo">
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span>01</span>
+                <h2>About Me</h2>
+            </div>
+
+            <p>
+                Saya adalah mahasiswa S1 Sistem Informasi di Universitas
+                Pembangunan Jaya. Saat ini saya sedang mempelajari
+                pemrograman web, sistem basis data, dan perancangan
+                sistem informasi. Saya memiliki semangat untuk terus
+                belajar, meningkatkan keterampilan, dan memperoleh
+                pengalaman baru melalui berbagai proyek.
+            </p>
+        </section>
+
+        <section class="section" id="profile">
+            <div class="section-heading">
+                <span>02</span>
+                <h2>Personal Information</h2>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <small>Full Name</small>
+                    <p>Ceppy Adrian Chandra</p>
+                </div>
+
+                <div class="info-item">
+                    <small>Student ID</small>
+                    <p>2025081059</p>
+                </div>
+
+                <div class="info-item">
+                    <small>University</small>
+                    <p>Universitas Pembangunan Jaya</p>
+                </div>
+
+                <div class="info-item">
+                    <small>Major</small>
+                    <p>Sistem Informasi</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="section-heading">
+                <span>03</span>
+                <h2>Education</h2>
+            </div>
+
+            <div class="education-card">
+                <small>UNDERGRADUATE PROGRAM</small>
+                <h3>Universitas Pembangunan Jaya</h3>
+                <p>S1 Sistem Informasi</p>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <span>04</span>
+                <h2>Skills & Interests</h2>
+            </div>
+
+            <div class="skills">
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">Database</span>
+                <span class="skill">Web Development</span>
+                <span class="skill">Technology</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Ceppy Adrian Chandra | Personal Portfolio</p>
+    </footer>
 
 </body>
 </html>
